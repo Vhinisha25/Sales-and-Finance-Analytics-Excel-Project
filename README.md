@@ -26,16 +26,32 @@ Codebasic's Excel course: https://codebasics.io/courses/excel-mother-of-business
 
 
 ## AtliQ Business Model
+![Atliq Business Model](Atliq%20Bussiness%20Model.png)
 
+---
 
 ## Tools used  
+- Microsoft Excel
+- Power Query
+- Power Pivot
+- Power BI
+- MySQL
 
+---
 
 ## Project Objective  
+- Analyze sales performance across different products, customers, divisions, and markets.
+- Evaluate financial performance using key metrics such as Net Sales, Gross Margin, and GM%.
+- Identify top-performing and underperforming products and customers.
+- Track sales trends and growth patterns to understand business performance.
+- Generate actionable insights to support data-driven business decisions and strategic planning.
+
+---
 
 
 ## Problem Statement  
-
+- To develop an interactive Sales and Finance Analytics Report that provides actionable business insights and supports informed strategic decision-making at AtliQ Hardware.
+---
 
 ## Sales Analysis  
 
