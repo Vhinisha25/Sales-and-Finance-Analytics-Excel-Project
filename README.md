@@ -169,7 +169,7 @@ Examines financial performance across individual markets, providing insights int
 ### 💡 Quarterly Gross Margin Percentage (GM%) by Location:  
 Tracks gross margin percentages across different locations on a quarterly basis, helping assess and compare regional profitability.  
 
-<img width="700" alt="image" src="GM% by SubZones.png">  
+<img width="700" alt="image" src="./GM_by_SubZones.png">  
 
 **Insights:**  
 
