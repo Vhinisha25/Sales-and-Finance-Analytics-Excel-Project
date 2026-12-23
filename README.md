@@ -143,6 +143,10 @@ Presents a year-wise breakdown of financial performance, offering visibility int
 --> A slight decline in Gross Margin Percentage (GM%) indicates scope for further improvement in cost efficiency and profitability.  
 --> Overall, the results reflect strong business growth, increased customer demand, and effective cost control, while highlighting opportunities to further improve profitability through better cost optimization.  
 
+### Certificate of Excel Course completion from Codebasics
+
+<img width="600" alt="image" src="Codebasics_ExcelCertification.png">
+
 
 ### 💡 Quarterly Profit & Loss (P&L) Comparison:  
 Analyses quarterly financial results to identify performance trends and changes in profitability over time.  
