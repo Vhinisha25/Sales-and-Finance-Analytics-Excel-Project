@@ -204,5 +204,9 @@ Tracks gross margin percentages across different locations on a quarterly basis,
 
 **Gross Margin % by Quarter:** Examined quarterly gross margin trends across different subzones. While the ANZ region experienced a decline in margins, North America maintained relatively stable performance, providing insights into regional profitability trends.  
 
+---
+
+### Certificate of Excel Course completion from Codebasics
 
 
+<img width="600" alt="image" src="Codebasics_ExcelCertification.png">
