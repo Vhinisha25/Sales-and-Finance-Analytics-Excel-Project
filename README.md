@@ -156,7 +156,7 @@ Sales demonstrated consistent growth over the years, with a particularly strong 
 ### 💡 Market-Specific Profit & Loss (P&L) Report:  
 Examines financial performance across individual markets, providing insights into revenue generation and profitability by region.  
 
-<img width="700" alt="image" src="P&L by market.png">  
+<img width="700" alt="image" src="GM_percentage by SubZones.png"> 
 
 **Insights:**  
 
@@ -169,7 +169,7 @@ Examines financial performance across individual markets, providing insights int
 ### 💡 Quarterly Gross Margin Percentage (GM%) by Location:  
 Tracks gross margin percentages across different locations on a quarterly basis, helping assess and compare regional profitability.  
 
-<img width="700" alt="image" src="./GM_by_SubZones.png">  
+<img width="700" alt="image" src= "GM% by SubZones.png">    
 
 **Insights:**  
 
