@@ -103,8 +103,78 @@ To determine the five countries that generated the highest sales revenue during 
 **Insights:**  India led the way with the most sales at $161.3 million. The USA, South Korea, the United Kingdom, and Canada also had strong sales.
 
 ---
-
 ## Financial Analysis  
+
+Financial reports play an essential role in evaluating business performance, identifying financial trends, and supporting strategic decision-making. They help businesses plan budgets, assess profitability, compare performance across markets, and develop strategies to adapt to changing market conditions. Below is an overview of the Financial Analytics Report developed for AtliQ Hardware.
+
+### 💡 Customer Net Sales Performance Report:  
+Provides insights into net sales generated from individual customers, helping evaluate customer contributions to overall revenue.  
+
+<img width="700" alt="image" src="Customer Performance Report-1.png">  
+
+<img width="700" alt="image" src="Customer Performance Report-2.png">  
+
+**Insights:**  
+
+--> In 2019, the company generated revenue of $87.5 million.  
+--> Revenue increased significantly to $196.7 million in 2020, reflecting strong business growth.  
+--> In 2021, revenue surged to $598.9 million, registering an impressive 304.5% growth compared to 2020.  
+--> Overall, the figures highlight a strong upward revenue trend over the three years, indicating growing customer demand and improved business performance.  
+
+### 💡 Market Performance vs. Sales Targets:  
+Compares actual sales performance against set targets across different markets, highlighting areas of growth and opportunities for improvement.  
+
+<img width="700" alt="image" src="Market Performance vs Target Report-1.png">  
+
+**Insights:**  
+
+--> The 2021 market performance analysis reveals varying results across countries when compared against their respective sales targets. Markets such as Australia, India, and Pakistan outperformed their targets, reflecting strong sales performance.  
+--> On the other hand, Austria, Poland, and South Korea recorded sales below their targets, indicating areas that require attention. This comparison helps identify market-wise performance gaps and provides valuable insights for improving sales strategies and future target planning.  
+
+### 💡 Yearly Profit & Loss (P&L) Report:  
+Presents a year-wise breakdown of financial performance, offering visibility into revenue, expenses, and profitability.
+
+<img width="700" alt="image" src="P&L By Fiscal Year.png">
+
+**Insights:**  
+
+--> Over the three-year period, Net Sales recorded remarkable growth of 204.5%, increasing from $87.5 million to $598.9 million.  
+--> Although the Cost of Goods Sold (COGS) increased significantly with rising sales, effective cost management helped maintain a healthy Gross Margin of $218.2 million.  
+--> A slight decline in Gross Margin Percentage (GM%) indicates scope for further improvement in cost efficiency and profitability.  
+--> Overall, the results reflect strong business growth, increased customer demand, and effective cost control, while highlighting opportunities to further improve profitability through better cost optimization.  
+
+
+### 💡 Quarterly Profit & Loss (P&L) Comparison:  
+Analyses quarterly financial results to identify performance trends and changes in profitability over time.  
+
+<img width="700" alt="image" src="P&L by Months.png">  
+
+**Insights:**  
+Sales demonstrated consistent growth over the years, with a particularly strong increase in 2021, more than doubling compared to 2020. Despite rising operational costs, the business maintained a healthy profit margin. This reflects the company's ability to drive revenue growth while managing expenses effectively, contributing to overall financial performance.  
+
+
+### 💡 Market-Specific Profit & Loss (P&L) Report:  
+Examines financial performance across individual markets, providing insights into revenue generation and profitability by region.  
+
+<img width="700" alt="image" src="P&L by market.png">  
+
+**Insights:**  
+
+--> Japan and New Zealand lead in profitability, recording the highest profit margins among all markets, indicating better returns relative to their costs.  
+--> Germany and Norway have comparatively lower profit margins, suggesting opportunities to improve cost efficiency and overall profitability.  
+--> The United Kingdom and the USA contribute significantly to overall sales, although their profit margins remain moderate compared to the top-performing markets.  
+--> Overall, the business maintains a healthy profit margin of 36.43% across all markets, reflecting strong financial performance with opportunities for further improvement in specific regions.  
+
+
+### 💡 Quarterly Gross Margin Percentage (GM%) by Location:  
+Tracks gross margin percentages across different locations on a quarterly basis, helping assess and compare regional profitability.  
+
+<img width="700" alt="image" src="GM% by SubZones.png">  
+
+**Insights:**  
+
+--> Gross margin trends varied across subzones over the three fiscal years. While the ANZ region experienced a decline in its margins, North America maintained relatively stable performance.  
+--> Overall, despite minor fluctuations across regions, gross margins remained fairly consistent over the three-year period, providing valuable insights into regional profitability trends and helping guide future business decisions.  
 
 
 ## Key Insights
