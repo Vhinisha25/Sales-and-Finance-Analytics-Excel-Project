@@ -169,15 +169,36 @@ Examines financial performance across individual markets, providing insights int
 ### 💡 Quarterly Gross Margin Percentage (GM%) by Location:  
 Tracks gross margin percentages across different locations on a quarterly basis, helping assess and compare regional profitability.  
 
-<img width="700" alt="image" src= "GM% by SubZones.png">    
+<img width="700" alt="image" src= "GM_percentage by SubZones.png">    
 
 **Insights:**  
 
 --> Gross margin trends varied across subzones over the three fiscal years. While the ANZ region experienced a decline in its margins, North America maintained relatively stable performance.  
 --> Overall, despite minor fluctuations across regions, gross margins remained fairly consistent over the three-year period, providing valuable insights into regional profitability trends and helping guide future business decisions.  
 
+---
 
-## Key Insights
+## Key Insights  
+
+**Customer Sales Performance:** The business witnessed substantial sales growth over the years, with revenue increasing by an impressive 304% in 2021. Amazon emerged as the leading customer in terms of sales for the year.  
+
+**Top 10 Products:** Identified the top 10 products with the highest sales growth between 2020 and 2021. AQ Electron 4 3600 Desktop Processor and AQ Pen Drive DRC were among the top-performing products across both years.  
+
+**Market Performance vs. Target:** Evaluated actual sales against the 2021 targets across different markets, highlighting countries that exceeded expectations and those with opportunities for improvement.  
+
+**New Products in 2021:** A total of 16 new products were introduced in 2021, with several showing promising sales performance. AQ Qwerty stood out as one of the top-performing new launches.  
+
+**Top 5 Countries in 2021:** India ranked first with sales of $161.3 million, followed by the USA, South Korea, the United Kingdom, and Canada, which also contributed significantly to overall revenue.  
+
+**Top and Bottom 5 Products (Units Sold):** AQ Gamers Ms and AQ Master Wired X1 Ms were among the best-selling products by quantity, while AQ Home Allin1 Gen 2 recorded comparatively lower sales, indicating potential areas for product and sales strategy improvements.  
+
+**Division-Level Report:** The PC division experienced remarkable growth, with sales increasing from $40.1 million in 2020 to $165.8 million in 2021, reflecting strong demand and business expansion.  
+
+**Profit and Loss Reports:** Analysed key financial metrics, including net sales, cost of goods sold, gross margin, and profitability across different fiscal periods to understand the company's overall financial performance.  
+
+**Profit and Loss by Market:** Japan and New Zealand recorded the highest profit margins, while Germany reported the lowest, highlighting differences in market-wise profitability and potential areas for improvement.  
+
+**Gross Margin % by Quarter:** Examined quarterly gross margin trends across different subzones. While the ANZ region experienced a decline in margins, North America maintained relatively stable performance, providing insights into regional profitability trends.  
 
 
 
